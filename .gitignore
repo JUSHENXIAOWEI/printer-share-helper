@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# WorkBuddy 内部文件 / 画布
+.workbuddy/
+*.miora
+
+# 构建产物与临时目录
+_build/
+dist/
+build/
+*.spec
+_tools/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
